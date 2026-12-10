@@ -98,7 +98,7 @@ class Dataset(torch.utils.data.Dataset):
         return bayer, gt_hdr
 
     def _add_train_noise(self, patch):
-        ''' Add noise to raw bayer iamge for training.
+        ''' Add noise to raw bayer image for training.
     
         '''
         patch_h, patch_w = patch.shape
@@ -108,7 +108,7 @@ class Dataset(torch.utils.data.Dataset):
 
     
     def _add_noise(self, patch):
-        ''' Add noise to raw bayer iamge for testing.
+        ''' Add noise to raw bayer image for testing.
         
         '''
         noise_h, noise_w = patch.shape
