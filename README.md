@@ -15,7 +15,7 @@
 
 ## Installation
 
-This repository is built in Pytorch 1.9.0 and tested on Ubuntu 16.04 enviornment (Python3.7, CUDA10.2, cuDNN7.6).
+This repository is built in Pytorch 1.9.0 and tested on Ubuntu 16.04 environment (Python3.7, CUDA10.2, cuDNN7.6).
 
 Please follow below instructions:
 1. Clone our repository
@@ -24,7 +24,7 @@ git clone git@github.com:KAIST-VCLAB/singshot-hdr-demosaicing.git
 cd singshot-hdr-demosaicing
 ```
 
-2. Make conda enviornment
+2. Make conda environment
 ```
 conda create -n pytorch190 python=3.7
 conda activate pytorch190
