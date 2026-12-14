@@ -340,7 +340,7 @@ class HDRTransformer(nn.Module):
 
     Attributes:
         rank (int): GPU rank
-        f1_num (int): channer number of feature extraction output
+        f1_num (int): channel number of feature extraction output
     """ 
     def __init__(self, rank ,fnum=32, num_blocks=[], keep_query=False, ffn_dconv=False, is_shared=False, add_level=False, is_local=False):
         super(HDRTransformer, self).__init__()
